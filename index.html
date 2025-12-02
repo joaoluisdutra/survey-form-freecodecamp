@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <title>Formulário de Contato</title>
+    </head>
+    <body>
+        <form id="survey-form">
+            <div class="main-input">
+                <h1 id="title">Formulário de Contato</h1>                
+                <img class="form-image" src="https://i.ibb.co/9gsVtzC/3549839-3.png"><br>
+                <hr><br><p id="description">Faça parte da nossa equipe!</p><br>
+                
+                <label for="name" id="name-label">Primeiro nome</label><br>
+                <input type="text" id="name" required placeholder="Seu nome">
+            </div>
+
+            <div class="main-input">
+                <label for="email" id="email-label">Email</label><br>
+                <input type="email" id="email" required placeholder="@gmail.com">
+            </div>
+
+            <div class="main-input">
+                <label for="number" id="number-label">Idade</label><br>
+                <input type="number" id="number" min="0" max="100" placeholder="18">
+            </div>
+
+            <div class="main-input">
+                <p>Qual sua área de atuação?</p>
+                <select id="dropdown">
+                    <option value="" disabled selected>Selecione a opção</option>
+                    <option value="estudante">Estudante</option>
+                    <option value="designer">Designer</option>
+                    <option value="programador">Programador</option>
+                    <option value="ui-ux">UI/UX</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+
+            <div class="recommend">
+                <p>Qual forma de trabalho é mais adequada para você?</p>
+                <input type="radio" id="presencial" name="recommend" value="presencial">
+                <label for="presencial">Presencial</label>
+                <br>
+                <input type="radio" id="hibrido" name="recommend" value="hibrido">
+                <label for="hibrido">Híbrido</label>
+                <br>
+                <input type="radio" id="home-office" name="recommend" value="home-office">
+                <label for="home-office">Home Office</label>
+                <br>
+            </div>
+
+            <div class="main-input">
+                <p>Em qual horário você se sente mais produtivo?</p>
+                <select name="" id="">
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="matutino">Matutino</option>
+                    <option value="vespertino">Vespertino</option>
+                    <option value="noturno">Noturno</option>
+                    <option value="proprios-horarios">Outro</option>
+                </select>
+            </div>
+
+            <div id="improvement">
+                <p>Como você ficou sabendo da nossa empresa?</p>
+                <input type="checkbox" id="indicacao" value="indicacao">
+                <label for="indicacao">Indicação</label>
+                <br>
+                <input type="checkbox" id="google" value="google">
+                <label for="google">Google</label>
+                <br>
+                <input type="checkbox" id="universidade" value="universidade">
+                <label for="universidade">Universidade</label>
+                <br>
+                <input type="checkbox" id="behance" value="behance">
+                <label for="behance">Behance</label>
+                <br>
+                <input type="checkbox" id="instagram" value="instagram">
+                <label for="instagram">Instagram</label>
+                <br>
+                <input type="checkbox" id="tiktok" value="tiktok">
+                <label for="tiktok">TikTok</label>
+                <br>
+                <input type="checkbox" id="youtube" value="youtube">
+                <label for="youtube">Youtube</label>
+                <br>
+                <input type="checkbox" id="infojobs" value="infojobs">
+                <label for="city-meetups">Infojobs</label>
+                <br>
+                <input type="checkbox" id="indeed" value="indeed">
+                <label for="indeed">Indeed</label>
+                <br>
+                <input type="checkbox" id="podcast" value="podcast">
+                <label for="podcast">Podcast</label>
+                <br>
+                <input type="checkbox" id="outro-fonte" value="outro-fonte">
+                <label for="outro-fonte">Outro</label>
+                <br>
+            </div>
+
+            <div>
+                <p>Não seja tímido, conte mais sobre o seu perfil!</p>
+                <textarea cols="30" rows="10" placeholder="Minha área de experiência abrange..."></textarea>
+            </div>
+
+            <button id="submit" type="submit">Enviar</button>
+        </form>
+    </body>
+    <br><br><br>
+</html>
